@@ -109,6 +109,8 @@ CARD_VALUES = {
     "K": 10,
 }
 
+EV_SIGNIFICANCE_THRESHOLD = 0.10
+
 
 def clear_screen() -> None:
     """Clear the terminal so the current question appears at the top."""
@@ -397,6 +399,27 @@ def run_quiz(
                 print(line)
                 ev_lines.append(line)
 
+            # If the simulated EV-best action disagrees with the book by a
+            # significant margin, surface that as an informational note.
+            ev_note = ""
+            valid_evs = {name: ev for name, ev in action_evs if ev is not None}
+            if valid_evs and entry.optimal_action in valid_evs:
+                best_action, best_ev = max(
+                    valid_evs.items(), key=lambda kv: kv[1]
+                )
+                book_ev = valid_evs[entry.optimal_action]
+                diff_from_book = best_ev - book_ev
+                if (
+                    best_action != entry.optimal_action
+                    and abs(diff_from_book) >= EV_SIGNIFICANCE_THRESHOLD
+                ):
+                    ev_note = (
+                        f"Note: simulated EV favors {best_action} "
+                        f"over book {entry.optimal_action} "
+                        f"by {diff_from_book:+.3f}."
+                    )
+                    print(ev_note)
+
             # Build a compact multi-line summary (including EV table) for display
             # before the next question.
             summary_lines: List[str] = []
@@ -417,6 +440,9 @@ def run_quiz(
                 summary_lines.append("    EVs (per 1 unit base bet):")
                 # ev_lines are already indented by two spaces; add two more for clarity
                 summary_lines.extend(f"    {line}" for line in ev_lines)
+
+            if ev_note:
+                summary_lines.append(f"    {ev_note}")
 
             last_result_summary = "\n".join(summary_lines)
 
