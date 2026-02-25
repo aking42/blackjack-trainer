@@ -318,7 +318,7 @@ def run_quiz(
             if last_result_summary:
                 print("---------------------------------------------------------")
                 print("Last question:")
-                print(f"  {last_result_summary}")
+                print(last_result_summary)
             print("---------------------------------------------------------")
 
             # Deal a random player hand (2 cards) and dealer upcard
@@ -375,20 +375,50 @@ def run_quiz(
             if ev_diff_str:
                 print(ev_diff_str)
 
-            # Build a compact summary of this question for display before the next one
-            ev_info = ""
-            if optimal_ev is not None:
-                ev_info = f" | Optimal EV {optimal_ev:+.3f}"
-            if chosen_ev is not None and optimal_ev is not None:
-                diff = optimal_ev - chosen_ev
-                ev_info += f" | Your EV {chosen_ev:+.3f} (diff {diff:+.3f})"
+            # Show EV for every available option (when known)
+            print("EVs (per 1 unit base bet):")
+            action_evs = [
+                ("HIT", entry.ev_hit),
+                ("STAND", entry.ev_stand),
+                ("DOUBLE", entry.ev_double),
+                ("SPLIT", entry.ev_split),
+            ]
+            ev_lines: List[str] = []
+            for name, ev in action_evs:
+                if ev is None:
+                    continue
+                markers = []
+                if name == entry.optimal_action:
+                    markers.append("optimal")
+                if name == user_action:
+                    markers.append("you")
+                marker_str = f" [{' & '.join(markers)}]" if markers else ""
+                line = f"  {name:<6}: {ev:+.3f}{marker_str}"
+                print(line)
+                ev_lines.append(line)
 
-            last_result_summary = (
-                f"{'Correct' if correct else 'Incorrect'} - "
+            # Build a compact multi-line summary (including EV table) for display
+            # before the next question.
+            summary_lines: List[str] = []
+            summary_lines.append(
+                f"  {'Correct' if correct else 'Incorrect'} - "
                 f"Player {format_cards(player_cards)} ({player_type} {player_value}) "
                 f"vs Dealer {dealer_card} | "
-                f"Optimal {entry.optimal_action}, You {user_action}{ev_info}"
+                f"Optimal {entry.optimal_action}, You {user_action}"
             )
+            if optimal_ev is not None:
+                summary_lines.append(f"    Optimal EV {optimal_ev:+.3f}")
+            if chosen_ev is not None and optimal_ev is not None:
+                diff = optimal_ev - chosen_ev
+                summary_lines.append(
+                    f"    Your EV {chosen_ev:+.3f} (diff {diff:+.3f})"
+                )
+            if ev_lines:
+                summary_lines.append("    EVs (per 1 unit base bet):")
+                # ev_lines are already indented by two spaces; add two more for clarity
+                summary_lines.extend(f"    {line}" for line in ev_lines)
+
+            last_result_summary = "\n".join(summary_lines)
 
             print("\nSession stats:")
             for line in stats.summary_lines():
