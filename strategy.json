@@ -1,0 +1,3502 @@
+[
+  {
+    "player_type": "hard",
+    "player_value": 5,
+    "dealer_upcard": 2,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 5,
+    "dealer_upcard": 3,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 5,
+    "dealer_upcard": 4,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 5,
+    "dealer_upcard": 5,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 5,
+    "dealer_upcard": 6,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 5,
+    "dealer_upcard": 7,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 5,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 5,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 5,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 5,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 6,
+    "dealer_upcard": 2,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 6,
+    "dealer_upcard": 3,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 6,
+    "dealer_upcard": 4,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 6,
+    "dealer_upcard": 5,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 6,
+    "dealer_upcard": 6,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 6,
+    "dealer_upcard": 7,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 6,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 6,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 6,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 6,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 7,
+    "dealer_upcard": 2,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 7,
+    "dealer_upcard": 3,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 7,
+    "dealer_upcard": 4,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 7,
+    "dealer_upcard": 5,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 7,
+    "dealer_upcard": 6,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 7,
+    "dealer_upcard": 7,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 7,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 7,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 7,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 7,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 8,
+    "dealer_upcard": 2,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 8,
+    "dealer_upcard": 3,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 8,
+    "dealer_upcard": 4,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 8,
+    "dealer_upcard": 5,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 8,
+    "dealer_upcard": 6,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 8,
+    "dealer_upcard": 7,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 8,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 8,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 8,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 8,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 9,
+    "dealer_upcard": 2,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 9,
+    "dealer_upcard": 3,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 9,
+    "dealer_upcard": 4,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 9,
+    "dealer_upcard": 5,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 9,
+    "dealer_upcard": 6,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 9,
+    "dealer_upcard": 7,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 9,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 9,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 9,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 9,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 10,
+    "dealer_upcard": 2,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 10,
+    "dealer_upcard": 3,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 10,
+    "dealer_upcard": 4,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 10,
+    "dealer_upcard": 5,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 10,
+    "dealer_upcard": 6,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 10,
+    "dealer_upcard": 7,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 10,
+    "dealer_upcard": 8,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 10,
+    "dealer_upcard": 9,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 10,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 10,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 11,
+    "dealer_upcard": 2,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 11,
+    "dealer_upcard": 3,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 11,
+    "dealer_upcard": 4,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 11,
+    "dealer_upcard": 5,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 11,
+    "dealer_upcard": 6,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 11,
+    "dealer_upcard": 7,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 11,
+    "dealer_upcard": 8,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 11,
+    "dealer_upcard": 9,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 11,
+    "dealer_upcard": 10,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 11,
+    "dealer_upcard": 11,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 12,
+    "dealer_upcard": 2,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 12,
+    "dealer_upcard": 3,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 12,
+    "dealer_upcard": 4,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 12,
+    "dealer_upcard": 5,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 12,
+    "dealer_upcard": 6,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 12,
+    "dealer_upcard": 7,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 12,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 12,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 12,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 12,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 13,
+    "dealer_upcard": 2,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 13,
+    "dealer_upcard": 3,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 13,
+    "dealer_upcard": 4,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 13,
+    "dealer_upcard": 5,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 13,
+    "dealer_upcard": 6,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 13,
+    "dealer_upcard": 7,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 13,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 13,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 13,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 13,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 14,
+    "dealer_upcard": 2,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 14,
+    "dealer_upcard": 3,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 14,
+    "dealer_upcard": 4,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 14,
+    "dealer_upcard": 5,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 14,
+    "dealer_upcard": 6,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 14,
+    "dealer_upcard": 7,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 14,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 14,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 14,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 14,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 15,
+    "dealer_upcard": 2,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 15,
+    "dealer_upcard": 3,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 15,
+    "dealer_upcard": 4,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 15,
+    "dealer_upcard": 5,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 15,
+    "dealer_upcard": 6,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 15,
+    "dealer_upcard": 7,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 15,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 15,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 15,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 15,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 16,
+    "dealer_upcard": 2,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 16,
+    "dealer_upcard": 3,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 16,
+    "dealer_upcard": 4,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 16,
+    "dealer_upcard": 5,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 16,
+    "dealer_upcard": 6,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 16,
+    "dealer_upcard": 7,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 16,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 16,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 16,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 16,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 17,
+    "dealer_upcard": 2,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 17,
+    "dealer_upcard": 3,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 17,
+    "dealer_upcard": 4,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 17,
+    "dealer_upcard": 5,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 17,
+    "dealer_upcard": 6,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 17,
+    "dealer_upcard": 7,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 17,
+    "dealer_upcard": 8,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 17,
+    "dealer_upcard": 9,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 17,
+    "dealer_upcard": 10,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 17,
+    "dealer_upcard": 11,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 18,
+    "dealer_upcard": 2,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 18,
+    "dealer_upcard": 3,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 18,
+    "dealer_upcard": 4,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 18,
+    "dealer_upcard": 5,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 18,
+    "dealer_upcard": 6,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 18,
+    "dealer_upcard": 7,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 18,
+    "dealer_upcard": 8,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 18,
+    "dealer_upcard": 9,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 18,
+    "dealer_upcard": 10,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 18,
+    "dealer_upcard": 11,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 19,
+    "dealer_upcard": 2,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 19,
+    "dealer_upcard": 3,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 19,
+    "dealer_upcard": 4,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 19,
+    "dealer_upcard": 5,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 19,
+    "dealer_upcard": 6,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 19,
+    "dealer_upcard": 7,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 19,
+    "dealer_upcard": 8,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 19,
+    "dealer_upcard": 9,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 19,
+    "dealer_upcard": 10,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 19,
+    "dealer_upcard": 11,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 20,
+    "dealer_upcard": 2,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 20,
+    "dealer_upcard": 3,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 20,
+    "dealer_upcard": 4,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 20,
+    "dealer_upcard": 5,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 20,
+    "dealer_upcard": 6,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 20,
+    "dealer_upcard": 7,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 20,
+    "dealer_upcard": 8,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 20,
+    "dealer_upcard": 9,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 20,
+    "dealer_upcard": 10,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 20,
+    "dealer_upcard": 11,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 21,
+    "dealer_upcard": 2,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 21,
+    "dealer_upcard": 3,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 21,
+    "dealer_upcard": 4,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 21,
+    "dealer_upcard": 5,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 21,
+    "dealer_upcard": 6,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 21,
+    "dealer_upcard": 7,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 21,
+    "dealer_upcard": 8,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 21,
+    "dealer_upcard": 9,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 21,
+    "dealer_upcard": 10,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "hard",
+    "player_value": 21,
+    "dealer_upcard": 11,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 13,
+    "dealer_upcard": 2,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 13,
+    "dealer_upcard": 3,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 13,
+    "dealer_upcard": 4,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 13,
+    "dealer_upcard": 5,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 13,
+    "dealer_upcard": 6,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 13,
+    "dealer_upcard": 7,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 13,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 13,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 13,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 13,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 14,
+    "dealer_upcard": 2,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 14,
+    "dealer_upcard": 3,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 14,
+    "dealer_upcard": 4,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 14,
+    "dealer_upcard": 5,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 14,
+    "dealer_upcard": 6,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 14,
+    "dealer_upcard": 7,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 14,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 14,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 14,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 14,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 15,
+    "dealer_upcard": 2,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 15,
+    "dealer_upcard": 3,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 15,
+    "dealer_upcard": 4,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 15,
+    "dealer_upcard": 5,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 15,
+    "dealer_upcard": 6,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 15,
+    "dealer_upcard": 7,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 15,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 15,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 15,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 15,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 16,
+    "dealer_upcard": 2,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 16,
+    "dealer_upcard": 3,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 16,
+    "dealer_upcard": 4,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 16,
+    "dealer_upcard": 5,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 16,
+    "dealer_upcard": 6,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 16,
+    "dealer_upcard": 7,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 16,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 16,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 16,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 16,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 17,
+    "dealer_upcard": 2,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 17,
+    "dealer_upcard": 3,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 17,
+    "dealer_upcard": 4,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 17,
+    "dealer_upcard": 5,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 17,
+    "dealer_upcard": 6,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 17,
+    "dealer_upcard": 7,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 17,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 17,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 17,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 17,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 18,
+    "dealer_upcard": 2,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 18,
+    "dealer_upcard": 3,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 18,
+    "dealer_upcard": 4,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 18,
+    "dealer_upcard": 5,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 18,
+    "dealer_upcard": 6,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 18,
+    "dealer_upcard": 7,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 18,
+    "dealer_upcard": 8,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 18,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 18,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 18,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 19,
+    "dealer_upcard": 2,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 19,
+    "dealer_upcard": 3,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 19,
+    "dealer_upcard": 4,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 19,
+    "dealer_upcard": 5,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 19,
+    "dealer_upcard": 6,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 19,
+    "dealer_upcard": 7,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 19,
+    "dealer_upcard": 8,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 19,
+    "dealer_upcard": 9,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 19,
+    "dealer_upcard": 10,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 19,
+    "dealer_upcard": 11,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 20,
+    "dealer_upcard": 2,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 20,
+    "dealer_upcard": 3,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 20,
+    "dealer_upcard": 4,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 20,
+    "dealer_upcard": 5,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 20,
+    "dealer_upcard": 6,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 20,
+    "dealer_upcard": 7,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 20,
+    "dealer_upcard": 8,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 20,
+    "dealer_upcard": 9,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 20,
+    "dealer_upcard": 10,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "soft",
+    "player_value": 20,
+    "dealer_upcard": 11,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 2,
+    "dealer_upcard": 2,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 2,
+    "dealer_upcard": 3,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 2,
+    "dealer_upcard": 4,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 2,
+    "dealer_upcard": 5,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 2,
+    "dealer_upcard": 6,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 2,
+    "dealer_upcard": 7,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 2,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 2,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 2,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 2,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 3,
+    "dealer_upcard": 2,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 3,
+    "dealer_upcard": 3,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 3,
+    "dealer_upcard": 4,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 3,
+    "dealer_upcard": 5,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 3,
+    "dealer_upcard": 6,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 3,
+    "dealer_upcard": 7,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 3,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 3,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 3,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 3,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 4,
+    "dealer_upcard": 2,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 4,
+    "dealer_upcard": 3,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 4,
+    "dealer_upcard": 4,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 4,
+    "dealer_upcard": 5,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 4,
+    "dealer_upcard": 6,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 4,
+    "dealer_upcard": 7,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 4,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 4,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 4,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 4,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 5,
+    "dealer_upcard": 2,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 5,
+    "dealer_upcard": 3,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 5,
+    "dealer_upcard": 4,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 5,
+    "dealer_upcard": 5,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 5,
+    "dealer_upcard": 6,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 5,
+    "dealer_upcard": 7,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 5,
+    "dealer_upcard": 8,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 5,
+    "dealer_upcard": 9,
+    "optimal_action": "DOUBLE",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 5,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 5,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 6,
+    "dealer_upcard": 2,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 6,
+    "dealer_upcard": 3,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 6,
+    "dealer_upcard": 4,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 6,
+    "dealer_upcard": 5,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 6,
+    "dealer_upcard": 6,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 6,
+    "dealer_upcard": 7,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 6,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 6,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 6,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 6,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 7,
+    "dealer_upcard": 2,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 7,
+    "dealer_upcard": 3,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 7,
+    "dealer_upcard": 4,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 7,
+    "dealer_upcard": 5,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 7,
+    "dealer_upcard": 6,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 7,
+    "dealer_upcard": 7,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 7,
+    "dealer_upcard": 8,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 7,
+    "dealer_upcard": 9,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 7,
+    "dealer_upcard": 10,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 7,
+    "dealer_upcard": 11,
+    "optimal_action": "HIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 8,
+    "dealer_upcard": 2,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 8,
+    "dealer_upcard": 3,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 8,
+    "dealer_upcard": 4,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 8,
+    "dealer_upcard": 5,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 8,
+    "dealer_upcard": 6,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 8,
+    "dealer_upcard": 7,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 8,
+    "dealer_upcard": 8,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 8,
+    "dealer_upcard": 9,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 8,
+    "dealer_upcard": 10,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 8,
+    "dealer_upcard": 11,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 9,
+    "dealer_upcard": 2,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 9,
+    "dealer_upcard": 3,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 9,
+    "dealer_upcard": 4,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 9,
+    "dealer_upcard": 5,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 9,
+    "dealer_upcard": 6,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 9,
+    "dealer_upcard": 7,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 9,
+    "dealer_upcard": 8,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 9,
+    "dealer_upcard": 9,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 9,
+    "dealer_upcard": 10,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 9,
+    "dealer_upcard": 11,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 10,
+    "dealer_upcard": 2,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 10,
+    "dealer_upcard": 3,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 10,
+    "dealer_upcard": 4,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 10,
+    "dealer_upcard": 5,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 10,
+    "dealer_upcard": 6,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 10,
+    "dealer_upcard": 7,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 10,
+    "dealer_upcard": 8,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 10,
+    "dealer_upcard": 9,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 10,
+    "dealer_upcard": 10,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 10,
+    "dealer_upcard": 11,
+    "optimal_action": "STAND",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 11,
+    "dealer_upcard": 2,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 11,
+    "dealer_upcard": 3,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 11,
+    "dealer_upcard": 4,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 11,
+    "dealer_upcard": 5,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 11,
+    "dealer_upcard": 6,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 11,
+    "dealer_upcard": 7,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 11,
+    "dealer_upcard": 8,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 11,
+    "dealer_upcard": 9,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 11,
+    "dealer_upcard": 10,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  },
+  {
+    "player_type": "pair",
+    "player_value": 11,
+    "dealer_upcard": 11,
+    "optimal_action": "SPLIT",
+    "ev_hit": null,
+    "ev_stand": null,
+    "ev_double": null,
+    "ev_split": null
+  }
+]
